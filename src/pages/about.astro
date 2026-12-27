@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="关于" description="关于这个 Markdown 静态博客模板。">
+  <h1 class="page-title">关于</h1>
+  <div class="prose">
+    <p>
+      这是一个干净、快速的 Markdown 静态博客模板。文章用 Markdown
+      写作，构建后生成纯静态 HTML，适合直接部署到 Cloudflare Pages。
+    </p>
+    <p>
+      把 <code>src/pages/about.astro</code> 改成你自己的介绍即可。站点标题和描述在{' '}
+      <code>src/consts.ts</code>，站点地址在 <code>astro.config.mjs</code>。
+    </p>
+    <p>
+      订阅更新请使用 <a href="/rss.xml">RSS</a>。
+    </p>
+  </div>
+</BaseLayout>

@@ -1,0 +1,40 @@
+---
+import { formatDate, isoDate, postHref, tagHref, type BlogPost } from '../utils/posts';
+
+interface Props {
+  posts: BlogPost[];
+}
+
+const { posts } = Astro.props;
+---
+
+{
+  posts.length === 0 ? (
+    <p class="empty">还没有已发布的文章。</p>
+  ) : (
+    <ul class="post-list">
+      {posts.map((post) => (
+        <li class="post-item">
+          <h2>
+            <a href={postHref(post)}>{post.data.title}</a>
+          </h2>
+          <p class="meta">
+            <time datetime={isoDate(post.data.pubDate)}>
+              {formatDate(post.data.pubDate)}
+            </time>
+          </p>
+          <p>{post.data.description}</p>
+          {post.data.tags.length > 0 && (
+            <ul class="tag-list">
+              {post.data.tags.map((tag) => (
+                <li>
+                  <a href={tagHref(tag)}>{tag}</a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </li>
+      ))}
+    </ul>
+  )
+}
