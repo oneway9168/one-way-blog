@@ -199,6 +199,15 @@ main {
   font-size: 0.88rem;
 }
 
+.hero .eyebrow {
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  margin: 0 0 0.55rem;
+  text-transform: uppercase;
+}
+
 .hero h1,
 .page-title {
   font-family: var(--serif);

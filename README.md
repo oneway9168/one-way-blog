@@ -1,6 +1,6 @@
-# 简记 · Markdown 静态博客
+# 风里有回声 · Markdown 静态博客
 
-一个干净、快速的 Astro Markdown 博客模板。文章用 Markdown 写作，构建后输出纯静态文件到 `dist/`，可直接部署到 Cloudflare Pages。
+「风里有回声」的个人博客源码。文章用 Markdown 写作，构建后输出纯静态文件到 `dist/`，由 Cloudflare Pages 部署到 [https://one-way.top](https://one-way.top)。
 
 ## 特性
 
@@ -57,7 +57,7 @@ draft: false
 
 ## 修改站点信息
 
-- 站点地址：编辑 `astro.config.mjs` 中的 `site`。默认值是 `https://example.pages.dev`，部署前请改成你的真实地址，例如 `https://your-blog.pages.dev`。
+- 站点地址：编辑 `astro.config.mjs` 中的 `site`。当前值是 `https://one-way.top`。
 - 站点标题和描述：编辑 `src/consts.ts`。
 - 关于页：编辑 `src/pages/about.astro`。
 

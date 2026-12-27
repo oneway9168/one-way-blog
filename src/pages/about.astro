@@ -1,20 +1,36 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 ---
 
-<BaseLayout title="关于" description="关于这个 Markdown 静态博客模板。">
+<BaseLayout title="关于" description={SITE_DESCRIPTION}>
   <h1 class="page-title">关于</h1>
   <div class="prose">
-    <p>
-      这是一个干净、快速的 Markdown 静态博客模板。文章用 Markdown
-      写作，构建后生成纯静态 HTML，适合直接部署到 Cloudflare Pages。
-    </p>
-    <p>
-      把 <code>src/pages/about.astro</code> 改成你自己的介绍即可。站点标题和描述在{' '}
-      <code>src/consts.ts</code>，站点地址在 <code>astro.config.mjs</code>。
-    </p>
-    <p>
-      订阅更新请使用 <a href="/rss.xml">RSS</a>。
-    </p>
+    <p>这里是「{SITE_TITLE}」的独立博客，放生活观察、数字工具、建站记录，也放一些慢慢想清楚的事。</p>
+    <p>一个用 one-way.top 记录生活、工具和长期思考的个人博客。</p>
+    <p>平台适合分发，个人网站适合沉淀。把长期内容放在自己的域名下，像是在互联网上留下一间可以慢慢布置的房间。</p>
+    <h2>网站入口</h2>
+    <ul>
+      <li>
+        <a href="https://one-way.top">one-way.top</a>
+      </li>
+      <li>
+        <a
+          href="https://github.com/oneway9168/one-way-blog"
+          target="_blank"
+          rel="noopener noreferrer">GitHub 仓库</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://dash.cloudflare.com/"
+          target="_blank"
+          rel="noopener noreferrer">Cloudflare Pages</a
+        >
+      </li>
+      <li>
+        <a href="/rss.xml">RSS</a>
+      </li>
+    </ul>
   </div>
 </BaseLayout>
